@@ -1,0 +1,7 @@
+{
+  "duration_ms": 4500,
+  "cues": [
+    {"start_ms": 200, "end_ms": 1800, "ta": "இதைப் பார்த்தீங்களா?", "en": "Have you seen this?", "emphasis": ["seen"]},
+    {"start_ms": 2000, "end_ms": 4400, "ta": "எல்லா model-மும் ஒரே மாதிரி இல்லை.", "en": "Not every model is the same.", "emphasis": ["Not", "model"]}
+  ]
+}
